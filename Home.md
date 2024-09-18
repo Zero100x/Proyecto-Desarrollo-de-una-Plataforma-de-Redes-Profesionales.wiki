@@ -1,20 +1,22 @@
 # Proyecto: Desarrollo de una Plataforma de Redes Profesionales
 
 
-Claro, aquí tienes un desarrollo más detallado y extenso para cada sección del proyecto de la plataforma de redes profesionales:
+## Listado de Historias de Usuario
 
-Listado Extendido de Historias de Usuario
-Registro de Usuario
+## Registro de Usuario
 
 Narrativa: Como profesional, quiero registrarme en la plataforma usando mi correo electrónico o redes sociales, para acceder a todas las funcionalidades.
-Criterios de aceptación:
-El formulario de registro debe solicitar información básica: nombre, correo electrónico, y contraseña.
-Se debe permitir el registro mediante autenticación de terceros (OAuth) usando Google, LinkedIn, o Facebook.
-El sistema debe enviar un correo de verificación tras el registro.
-Los errores en el formulario de registro deben mostrarse en tiempo real.
-El sistema debe confirmar el registro exitoso con una notificación visual.
-El sistema debe verificar que el correo no esté previamente registrado.
-Autenticación de Usuario
+
+## Criterios de aceptación:
+
+*El formulario de registro debe solicitar información básica: nombre, correo electrónico, y contraseña.
+*Se debe permitir el registro mediante autenticación de terceros (OAuth) usando Google, LinkedIn, o Facebook.
+*El sistema debe enviar un correo de verificación tras el registro.
+*Los errores en el formulario de registro deben mostrarse en tiempo real.
+*El sistema debe confirmar el registro exitoso con una notificación visual.
+*El sistema debe verificar que el correo no esté previamente registrado.
+
+## Autenticación de Usuario
 
 Narrativa: Como usuario registrado, quiero poder iniciar sesión de manera segura para acceder a mi perfil y red de contactos.
 Criterios de aceptación:
