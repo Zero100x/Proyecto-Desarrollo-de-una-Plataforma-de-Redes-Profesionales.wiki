@@ -10,44 +10,44 @@
 * RF-02: El sistema debe permitir a los usuarios registrarse utilizando cuentas de redes sociales (Google, Facebook, LinkedIn).
 
 * Debe utilizarse un protocolo de autorización seguro como OAuth para conectarse a las APIs de las redes sociales.
-* * El sistema debe obtener los datos de perfil del usuario (nombre, correo electrónico, foto de perfil) y guardarlos automáticamente.
-* * RF-03: El sistema debe permitir al usuario elegir una contraseña durante el registro, con un validador de requisitos en tiempo real.
+* El sistema debe obtener los datos de perfil del usuario (nombre, correo electrónico, foto de perfil) y guardarlos automáticamente.
+* RF-03: El sistema debe permitir al usuario elegir una contraseña durante el registro, con un validador de requisitos en tiempo real.
 
 * El validador debe mostrar el nivel de seguridad de la contraseña mediante colores (rojo, amarillo, verde).
-* * Los requisitos de seguridad deben incluir al menos 8 caracteres, un número, una mayúscula y un carácter especial.
-* * RF-04: El sistema debe enviar un correo de confirmación al usuario tras el registro para validar su dirección de correo electrónico.
+* los requisitos de seguridad deben incluir al menos 8 caracteres, un número, una mayúscula y un carácter especial.
+* RF-04: El sistema debe enviar un correo de confirmación al usuario tras el registro para validar su dirección de correo electrónico.
 
 * El correo debe contener un enlace de activación con un tiempo de expiración (ej: 24 horas).
-Si el usuario no activa su cuenta en el tiempo asignado, debe permitirse reenviar el correo.
-RF-05: El sistema debe permitir a los usuarios completar campos adicionales opcionales durante el registro, como:
+* Si el usuario no activa su cuenta en el tiempo asignado, debe permitirse reenviar el correo.
+* RF-05: El sistema debe permitir a los usuarios completar campos adicionales opcionales durante el registro, como:
 
-Puesto actual
-Sector de trabajo
-Ubicación geográfica
-Descripción personal o biografía
-RF-06: El sistema debe permitir al usuario aceptar los términos y condiciones y la política de privacidad durante el registro.
+* Puesto actual
+* Sector de trabajo
+* Ubicación geográfica
+* Descripción personal o biografía
+* RF-06: El sistema debe permitir al usuario aceptar los términos y condiciones y la política de privacidad durante el registro.
 
 * El checkbox de aceptación debe ser obligatorio antes de finalizar el registro.
-RF-07: El sistema debe permitir a los usuarios recibir un correo de bienvenida tras la activación de su cuenta.
+* RF-07: El sistema debe permitir a los usuarios recibir un correo de bienvenida tras la activación de su cuenta.
 
 * El correo debe incluir consejos iniciales sobre cómo usar la plataforma.
-2. Inicio de Sesión
-RF-08: El sistema debe permitir a los usuarios iniciar sesión proporcionando su correo electrónico y contraseña.
+###  **2. Inicio de Sesión**
+* RF-08: El sistema debe permitir a los usuarios iniciar sesión proporcionando su correo electrónico y contraseña.
 
-El sistema debe mostrar mensajes claros en caso de error en las credenciales ingresadas.
-Debe mostrarse un botón de “Mostrar/Ocultar Contraseña” en el campo de la contraseña para facilitar su entrada.
-RF-09: El sistema debe permitir a los usuarios iniciar sesión utilizando redes sociales.
+* El sistema debe mostrar mensajes claros en caso de error en las credenciales ingresadas.
+* Debe mostrarse un botón de “Mostrar/Ocultar Contraseña” en el campo de la contraseña para facilitar su entrada.
+* RF-09: El sistema debe permitir a los usuarios iniciar sesión utilizando redes sociales.
 
-El sistema debe permitir la autenticación OAuth para las redes sociales vinculadas (Google, Facebook, LinkedIn).
-Si la red social no está vinculada, se debe ofrecer la opción de crear una nueva cuenta o vincular la cuenta existente.
-RF-10: El sistema debe permitir a los usuarios activar la opción "Recordar sesión" durante el inicio de sesión.
+* El sistema debe permitir la autenticación OAuth para las redes sociales vinculadas (Google, Facebook, LinkedIn).
+* Si la red social no está vinculada, se debe ofrecer la opción de crear una nueva cuenta o vincular la cuenta existente.
+* RF-10: El sistema debe permitir a los usuarios activar la opción "Recordar sesión" durante el inicio de sesión.
 
-El sistema debe mantener la sesión del usuario activa durante un periodo determinado (ej: 30 días) si se selecciona esta opción.
-El sistema debe almacenar la sesión utilizando cookies seguras o tokens JWT.
-RF-11: El sistema debe permitir a los usuarios iniciar sesión en múltiples dispositivos simultáneamente.
+* El sistema debe mantener la sesión del usuario activa durante un periodo determinado (ej: 30 días) si se selecciona esta opción.
+* El sistema debe almacenar la sesión utilizando cookies seguras o tokens JWT.
+* RF-11: El sistema debe permitir a los usuarios iniciar sesión en múltiples dispositivos simultáneamente.
 
-Cada sesión debe ser gestionada de forma independiente y permitir la sincronización de datos entre dispositivos.
-RF-12: El sistema debe mostrar el último inicio de sesión en la cuenta del usuario, con detalles como la fecha, hora y ubicación aproximada.
+* Cada sesión debe ser gestionada de forma independiente y permitir la sincronización de datos entre dispositivos.
+* RF-12: El sistema debe mostrar el último inicio de sesión en la cuenta del usuario, con detalles como la fecha, hora y ubicación aproximada.
 
 Esto debe incluir la IP y dispositivo desde donde se realizó el último inicio de sesión.
 RF-13: El sistema debe bloquear la cuenta del usuario tras 5 intentos fallidos consecutivos de inicio de sesión.
