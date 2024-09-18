@@ -5,7 +5,7 @@
 
 ## **Registro de Usuario**
 
-**Narrativa:** Como profesional, quiero registrarme en la plataforma usando mi correo electrónico o redes sociales, para acceder a todas las funcionalidades.
+* **Narrativa:** Como profesional, quiero registrarme en la plataforma usando mi correo electrónico o redes sociales, para acceder a todas las funcionalidades.
 
 ## Criterios de aceptación:
 
@@ -18,14 +18,15 @@
 
 ## Autenticación de Usuario
 
-Narrativa: Como usuario registrado, quiero poder iniciar sesión de manera segura para acceder a mi perfil y red de contactos.
-Criterios de aceptación:
-El sistema debe validar el correo y la contraseña del usuario.
-Los usuarios deben poder iniciar sesión a través de redes sociales utilizando OAuth.
-El sistema debe redirigir al usuario a su página de perfil tras el inicio de sesión exitoso.
-Los intentos fallidos de inicio de sesión deben mostrar mensajes de error claros.
-El sistema debe bloquear la cuenta tras varios intentos fallidos y enviar un correo de recuperación.
-Recuperación de Contraseña
+* **Narrativa:** Como usuario registrado, quiero poder iniciar sesión de manera segura para acceder a mi perfil y red de contactos.
+**Criterios de aceptación:**
+* El sistema debe validar el correo y la contraseña del usuario.
+* Los usuarios deben poder iniciar sesión a través de redes sociales utilizando OAuth.
+* El sistema debe redirigir al usuario a su página de perfil tras el inicio de sesión exitoso.
+* Los intentos fallidos de inicio de sesión deben mostrar mensajes de error claros.
+* El sistema debe bloquear la cuenta tras varios intentos fallidos y enviar un correo de recuperación.
+
+## **Recuperación de Contraseña**
 
 Narrativa: Como usuario, quiero poder recuperar mi contraseña en caso de olvidarla para continuar usando mi cuenta.
 Criterios de aceptación:
