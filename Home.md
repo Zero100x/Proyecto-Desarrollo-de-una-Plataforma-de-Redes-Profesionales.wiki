@@ -9,12 +9,12 @@ Narrativa: Como profesional, quiero registrarme en la plataforma usando mi corre
 
 ## Criterios de aceptación:
 
-*El formulario de registro debe solicitar información básica: nombre, correo electrónico, y contraseña.
-*Se debe permitir el registro mediante autenticación de terceros (OAuth) usando Google, LinkedIn, o Facebook.
-*El sistema debe enviar un correo de verificación tras el registro.
-*Los errores en el formulario de registro deben mostrarse en tiempo real.
-*El sistema debe confirmar el registro exitoso con una notificación visual.
-*El sistema debe verificar que el correo no esté previamente registrado.
+* El formulario de registro debe solicitar información básica: nombre, correo electrónico, y contraseña.
+* Se debe permitir el registro mediante autenticación de terceros (OAuth) usando Google, LinkedIn, o Facebook.
+* El sistema debe enviar un correo de verificación tras el registro.
+* Los errores en el formulario de registro deben mostrarse en tiempo real.
+* El sistema debe confirmar el registro exitoso con una notificación visual.
+* El sistema debe verificar que el correo no esté previamente registrado.
 
 ## Autenticación de Usuario
 
