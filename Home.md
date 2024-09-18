@@ -6,8 +6,8 @@
 * RF-01: El sistema debe permitir a los usuarios crear una cuenta proporcionando su nombre completo, dirección de correo electrónico y una contraseña segura.
 
 * El sistema debe validar el formato del correo electrónico y la fortaleza de la contraseña antes de permitir el registro.
-* * Debe mostrar un mensaje de error en caso de que el correo ya esté en uso o si la contraseña no cumple los requisitos de seguridad.
-* * RF-02: El sistema debe permitir a los usuarios registrarse utilizando cuentas de redes sociales (Google, Facebook, LinkedIn).
+*  Debe mostrar un mensaje de error en caso de que el correo ya esté en uso o si la contraseña no cumple los requisitos de seguridad.
+* RF-02: El sistema debe permitir a los usuarios registrarse utilizando cuentas de redes sociales (Google, Facebook, LinkedIn).
 
 * Debe utilizarse un protocolo de autorización seguro como OAuth para conectarse a las APIs de las redes sociales.
 * * El sistema debe obtener los datos de perfil del usuario (nombre, correo electrónico, foto de perfil) y guardarlos automáticamente.
