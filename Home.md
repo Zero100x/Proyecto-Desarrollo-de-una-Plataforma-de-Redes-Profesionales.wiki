@@ -1,11 +1,11 @@
 # Proyecto: Desarrollo de una Plataforma de Redes Profesionales
 
 
-## Listado de Historias de Usuario
+## **Listado de Historias de Usuario**
 
-## Registro de Usuario
+## **Registro de Usuario**
 
-Narrativa: Como profesional, quiero registrarme en la plataforma usando mi correo electrónico o redes sociales, para acceder a todas las funcionalidades.
+**Narrativa:** Como profesional, quiero registrarme en la plataforma usando mi correo electrónico o redes sociales, para acceder a todas las funcionalidades.
 
 ## Criterios de aceptación:
 
