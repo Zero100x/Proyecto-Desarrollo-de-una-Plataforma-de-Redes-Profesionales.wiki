@@ -1,44 +1,44 @@
 **1. Registro y Autenticación**
 
-RQF-001: Registro con Email
+* RQF-001: Registro con Email
   Como usuario, quiero registrarme con mi dirección de correo electrónico para poder acceder a la plataforma con una cuenta personalizada.
 
-RQF-002: Registro con Redes Sociales:
+* RQF-002: Registro con Redes Sociales:
   Como usuario, quiero registrarme utilizando mis cuentas de redes sociales para agilizar el proceso de registro sin necesidad de crear nuevas 
   credenciales.
 
-RQF-003: Autenticación Segura:
+* RQF-003: Autenticación Segura:
   Como usuario, quiero autenticarme con mi nombre de usuario y contraseña para garantizar la seguridad de mi cuenta.
 
-RQF-004: Autenticación de Dos Factores:
+* RQF-004: Autenticación de Dos Factores:
   Como usuario, quiero habilitar la autenticación de dos factores para agregar una capa adicional de seguridad a mi cuenta.
 
-RQF-005: Recuperación de Contraseña:
+* RQF-005: Recuperación de Contraseña:
   Como usuario, quiero poder recuperar mi contraseña en caso de olvidarla para no perder acceso a mi cuenta.
 
-RQF-006: Validación de Nueva Contraseña:
+* RQF-006: Validación de Nueva Contraseña:
   Como usuario, quiero que mi nueva contraseña sea validada para asegurar que cumple con los estándares de seguridad.
 
 **2. Perfil de Usuario**
 
-RQF-007: Creación de Perfil Profesional:
+* RQF-007: Creación de Perfil Profesional:
   Como usuario, quiero crear un perfil profesional para mostrar mi información laboral y académica en la plataforma.
 
-RQF-008: Edición de Perfil Profesional:
+* RQF-008: Edición de Perfil Profesional:
   Como usuario, quiero poder editar mi perfil profesional para mantener actualizada mi información personal y profesional.
 
-RQF-009: Carga de Foto de Perfil:
+* RQF-009: Carga de Foto de Perfil:
   Como usuario, quiero subir una foto de perfil para personalizar mi cuenta y hacerla visualmente identificable.
 
-RQF-010: Carga de Banner Personalizado:
+*RQF-010: Carga de Banner Personalizado:
   Como usuario, quiero subir un banner personalizado para darle un aspecto único a mi perfil.
 
 **3. Conexiones y Red de Contactos**
 
-RQF-011: Envío de Solicitudes de Conexión:
+* RQF-011: Envío de Solicitudes de Conexión:
   Como usuario, quiero enviar solicitudes de conexión a otros usuarios para ampliar mi red de contactos profesionales.
 
-RQF-012: Recepción de Solicitudes de Conexión:
+* RQF-012: Recepción de Solicitudes de Conexión:
   Como usuario, quiero recibir solicitudes de conexión para decidir si acepto o rechazo la conexión.
 
 RQF-013: Gestión de Conexiones:
