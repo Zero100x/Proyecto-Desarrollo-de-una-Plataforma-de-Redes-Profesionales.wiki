@@ -67,27 +67,27 @@
 * **RQF-019 - Búsqueda de Perfiles por Nombre:**
   Como usuario, quiero buscar perfiles por nombre para encontrar rápidamente a personas específicas en la plataforma.
 
-* RQF-020 - Búsqueda por Criterios Adicionales (ubicación, industria):
+* **RQF-020 - Búsqueda por Criterios Adicionales (ubicación, industria):**
   Como usuario, quiero buscar perfiles utilizando filtros como ubicación o industria para encontrar personas relevantes a mi área profesional.
 
-* RQF-021 - Filtrado de Resultados de Búsqueda:
+* **RQF-021 - Filtrado de Resultados de Búsqueda:**
   Como usuario, quiero aplicar filtros avanzados a mis búsquedas para obtener resultados más precisos.
 
-* RQF-022 - Guardar Búsquedas Frecuentes:
+* **RQF-022 - Guardar Búsquedas Frecuentes:**
   Como usuario, quiero guardar mis búsquedas frecuentes para acceder fácilmente a los resultados en futuras ocasiones.
 
 **6. Ofertas de Empleo y Postulaciones**
 
-* RQF-023 - Publicación de Ofertas de Empleo:
+* **RQF-023 - Publicación de Ofertas de Empleo:**
   Como empleador, quiero publicar ofertas de empleo en la plataforma para atraer candidatos calificados.
 
-* RQF-024 - Gestión de Postulaciones:
+* **RQF-024 - Gestión de Postulaciones:**
   Como usuario, quiero gestionar las ofertas a las que he postulado para hacer seguimiento de mi estado en cada proceso.
 
-* RQF-025 - Aplicar a Ofertas de Empleo:
+* **RQF-025 - Aplicar a Ofertas de Empleo:**
   Como usuario, quiero postularme a ofertas de empleo directamente en la plataforma para facilitar el proceso de búsqueda laboral.
 
-* RQF-026 - Visualización de Estado de Postulaciones:
+* **RQF-026 - Visualización de Estado de Postulaciones:**
   Como usuario, quiero ver el estado de mis postulaciones para estar informado de su progreso en tiempo real.
 
 **7. Mensajería y Notificaciones**
