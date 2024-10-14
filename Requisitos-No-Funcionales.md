@@ -61,10 +61,10 @@
 * RNF-020 - Compatibilidad Multidispositivo:  
     La interfaz debe ser completamente funcional en dispositivos móviles, tabletas y navegadores web utilizando principios de diseño responsive.
 
-* RNF-021 - Resistencia a Ataques DDoS: 
+* **RNF-021 - Resistencia a Ataques DDoS:** 
     El sistema debe implementar medidas de protección contra ataques DDoS, utilizando servicios de mitigación como Cloudflare o similares.
 
-* RNF-022 - Monitoreo y Alerta de Fallos: 
+* **RNF-022 - Monitoreo y Alerta de Fallos:** 
     El sistema debe contar con un servicio de monitoreo en tiempo real que alerte sobre caídas o fallos en menos de 1 minuto.
 
 * **RNF-023 - Mantenimiento y Actualización:**  
