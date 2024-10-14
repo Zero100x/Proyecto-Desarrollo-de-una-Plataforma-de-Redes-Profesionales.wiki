@@ -28,10 +28,10 @@
 * **RNF-009 - Optimización de Búsquedas:**  
    El sistema debe procesar búsquedas en menos de 2 segundos para búsquedas con menos de 100,000 resultados.
 
-* **RNF-010 - Indexación de Datos:  **
+* **RNF-010 - Indexación de Datos:**
     Todos los perfiles deben ser indexados para permitir una búsqueda eficiente mediante un motor de búsqueda como ElasticSearch.
 
-* **RNF-011 - Capacidad de Escalabilidad en Ofertas: ** 
+* **RNF-011 - Capacidad de Escalabilidad en Ofertas:** 
     El sistema debe poder gestionar un máximo de 500,000 ofertas de empleo activas sin comprometer el rendimiento.
 
 * **RNF-012 - Protección de Datos:**  
