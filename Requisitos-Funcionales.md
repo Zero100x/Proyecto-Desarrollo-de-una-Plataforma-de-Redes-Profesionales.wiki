@@ -92,29 +92,29 @@
 
 **7. Mensajería y Notificaciones**
 
-* RQF-027 - Enviar Mensajes Directos:
+* **RQF-027 - Enviar Mensajes Directos:**
   Como usuario, quiero enviar mensajes directos a otros usuarios para comunicarme de manera privada y rápida.
 
-* RQF-028 - Historial de Mensajes:
+* **RQF-028 - Historial de Mensajes:**
   Como usuario, quiero ver el historial de mis conversaciones para acceder a información previamente compartida.
 
-* RQF-029 - Notificaciones de Solicitudes de Conexión:
+* **RQF-029 - Notificaciones de Solicitudes de Conexión:**
   Como usuario, quiero recibir notificaciones de nuevas solicitudes de conexión para gestionarlas de inmediato.
 
-* RQF-030 - Notificaciones de Mensajes y Actualizaciones:
+* **RQF-030 - Notificaciones de Mensajes y Actualizaciones:**
   Como usuario, quiero recibir notificaciones de nuevos mensajes y actualizaciones relevantes para estar al tanto de las interacciones en la plataforma.
 
 **8. Privacidad y Configuración de la Cuenta**
 
-* RQF-031 - Configuración de Privacidad del Perfil:
+* **RQF-031 - Configuración de Privacidad del Perfil:**
   Como usuario, quiero configurar la privacidad de mi perfil para controlar quién puede ver mi información personal y profesional.
 
-* RQF-032 - Gestión de Configuración de Cuenta:
+* **RQF-032 - Gestión de Configuración de Cuenta:**
   Como usuario, quiero gestionar mi configuración de cuenta para modificar mis datos personales, contraseña y preferencias de notificación.
 
 **9. Integración con Otras Plataformas**
 
-* RQF-033 - Importación de Datos de Trabajos:
+* **RQF-033 - Importación de Datos de Trabajos:**
   Como usuario, quiero importar datos de mis trabajos anteriores desde otras plataformas para ahorrar tiempo al completar mi perfil 
 
 
