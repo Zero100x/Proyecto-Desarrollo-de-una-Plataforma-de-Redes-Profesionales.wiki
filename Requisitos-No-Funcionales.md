@@ -1,6 +1,7 @@
 **Requerimientos No Funcionales (RNF)**
 
-* RNF-001: Seguridad de la Información: 
+* RNF-001: Seguridad de la Información:
+ 
    El sistema debe asegurar que todas las contraseñas y datos sensibles sean almacenados usando un algoritmo de cifrado robusto como bcrypt o SHA-256.
 
 * RNF-002: Tiempo de Respuesta de Autenticación:  
