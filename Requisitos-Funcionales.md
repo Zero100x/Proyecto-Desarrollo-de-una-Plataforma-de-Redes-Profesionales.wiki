@@ -19,3 +19,31 @@ RQF-005: Recuperación de Contraseña:
 RQF-006: Validación de Nueva Contraseña:
   Como usuario, quiero que mi nueva contraseña sea validada para asegurar que cumple con los estándares de seguridad.
 
+2. Perfil de Usuario
+
+RQF-007: Creación de Perfil Profesional:
+  Como usuario, quiero crear un perfil profesional para mostrar mi información laboral y académica en la plataforma.
+
+RQF-008: Edición de Perfil Profesional:
+  Como usuario, quiero poder editar mi perfil profesional para mantener actualizada mi información personal y profesional.
+
+RQF-009: Carga de Foto de Perfil:
+  Como usuario, quiero subir una foto de perfil para personalizar mi cuenta y hacerla visualmente identificable.
+
+RQF-010: Carga de Banner Personalizado:
+  Como usuario, quiero subir un banner personalizado para darle un aspecto único a mi perfil.
+
+3. Conexiones y Red de Contactos
+
+RQF-011: Envío de Solicitudes de Conexión:
+  Como usuario, quiero enviar solicitudes de conexión a otros usuarios para ampliar mi red de contactos profesionales.
+
+RQF-012: Recepción de Solicitudes de Conexión:
+  Como usuario, quiero recibir solicitudes de conexión para decidir si acepto o rechazo la conexión.
+
+RQF-013: Gestión de Conexiones:
+  Como usuario, quiero gestionar mis conexiones para mantener organizada mi red de contactos y eliminar aquellas que ya no sean relevantes.
+
+RQF-014: Visualización de Actualizaciones en Feed:
+  Como usuario, quiero ver las actualizaciones de mis contactos en el feed para mantenerme informado sobre sus actividades recientes.
+
