@@ -67,6 +67,6 @@
 * RNF-022 - Monitoreo y Alerta de Fallos: 
     El sistema debe contar con un servicio de monitoreo en tiempo real que alerte sobre caídas o fallos en menos de 1 minuto.
 
-* RNF-023 - Mantenimiento y Actualización:  
+* **RNF-023 - Mantenimiento y Actualización:**  
     Las actualizaciones del sistema deben realizarse sin interrumpir el servicio, utilizando técnicas de deployment en caliente.
 
