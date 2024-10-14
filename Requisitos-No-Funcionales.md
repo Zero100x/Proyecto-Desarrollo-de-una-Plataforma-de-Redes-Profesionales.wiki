@@ -1,4 +1,4 @@
-Requerimientos No Funcionales (RNF)
+**Requerimientos No Funcionales (RNF)**
 
 RNF-001: Seguridad de la Información 
    El sistema debe asegurar que todas las contraseñas y datos sensibles sean almacenados usando un algoritmo de cifrado robusto como bcrypt o SHA-256.
