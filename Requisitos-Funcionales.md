@@ -47,3 +47,32 @@ RQF-013: Gestión de Conexiones:
 RQF-014: Visualización de Actualizaciones en Feed:
   Como usuario, quiero ver las actualizaciones de mis contactos en el feed para mantenerme informado sobre sus actividades recientes.
 
+4. Publicaciones y Contenido
+
+RQF-015: Creación de Publicaciones de Texto:
+  Como usuario, quiero crear publicaciones de texto en mi perfil para compartir información y opiniones con mis contactos.
+
+RQF-016: Adjuntar Contenido Multimedia:
+  Como usuario, quiero adjuntar imágenes o videos en mis publicaciones para hacerlas más atractivas e informativas.
+
+RQF-017: Interacción con Publicaciones (Me gusta, comentarios, compartir):
+  Como usuario, quiero interactuar con las publicaciones de otros mediante me gusta, comentarios, y la opción de compartir para mostrar mi apoyo o 
+  generar conversación.
+
+RQF-018: Desactivar Comentarios en Publicaciones:
+  Como usuario, quiero poder desactivar los comentarios en mis publicaciones para limitar la interacción si lo considero necesario.
+
+5. Búsqueda y Exploración de Perfiles
+
+RQF-019: Búsqueda de Perfiles por Nombre:
+  Como usuario, quiero buscar perfiles por nombre para encontrar rápidamente a personas específicas en la plataforma.
+
+RQF-020: Búsqueda por Criterios Adicionales (ubicación, industria):
+  Como usuario, quiero buscar perfiles utilizando filtros como ubicación o industria para encontrar personas relevantes a mi área profesional.
+
+RQF-021: Filtrado de Resultados de Búsqueda:
+  Como usuario, quiero aplicar filtros avanzados a mis búsquedas para obtener resultados más precisos.
+
+RQF-022: Guardar Búsquedas Frecuentes:
+  Como usuario, quiero guardar mis búsquedas frecuentes para acceder fácilmente a los resultados en futuras ocasiones.
+
