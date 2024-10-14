@@ -96,7 +96,7 @@ RF-15: El sistema debe permitir a los usuarios recuperar su contraseña mediante
 * El usuario debe poder ver todas las cuentas vinculadas a su perfil y gestionarlas fácilmente.
 * RF-26: El sistema debe permitir que los usuarios eliminen su cuenta de la plataforma si así lo desean.
 
-* Debe requerirse una confirmación adicional para evitar eliminaciones accidentales.
+* Debe requerirse una confirmación adicional para evitar eliminaciones accidental.
 * Una vez eliminada, todos los datos asociados a la cuenta deben ser borrados de forma permanente después de un periodo de gracia (por ejemplo, 30 días).
 **### 7. Notificaciones de Seguridad**
 * RF-27: El sistema debe enviar una notificación por correo electrónico cada vez que el usuario inicie sesión desde un nuevo dispositivo o ubicación geográfica.
