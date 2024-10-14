@@ -1,4 +1,4 @@
-1. Registro y Autenticación
+**1. Registro y Autenticación**
 
 RQF-001: Registro con Email
   Como usuario, quiero registrarme con mi dirección de correo electrónico para poder acceder a la plataforma con una cuenta personalizada.
@@ -103,6 +103,20 @@ RQF-029: Notificaciones de Solicitudes de Conexión:
 
 RQF-030: Notificaciones de Mensajes y Actualizaciones:
   Como usuario, quiero recibir notificaciones de nuevos mensajes y actualizaciones relevantes para estar al tanto de las interacciones en la plataforma.
+
+8. Privacidad y Configuración de la Cuenta
+
+RQF-031: Configuración de Privacidad del Perfil:
+  Como usuario, quiero configurar la privacidad de mi perfil para controlar quién puede ver mi información personal y profesional.
+
+RQF-032: Gestión de Configuración de Cuenta:
+  Como usuario, quiero gestionar mi configuración de cuenta para modificar mis datos personales, contraseña y preferencias de notificación.
+
+9. Integración con Otras Plataformas
+
+RQF-033: Importación de Datos de Trabajos:
+  Como usuario, quiero importar datos de mis trabajos anteriores desde otras plataformas para ahorrar tiempo al completar mi perfil (funcionalidad en 
+  desarrollo).
 
 
 
