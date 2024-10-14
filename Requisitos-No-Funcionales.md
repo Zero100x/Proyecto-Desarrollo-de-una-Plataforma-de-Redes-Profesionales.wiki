@@ -52,10 +52,10 @@
 * **RNF-017 - Tiempo de Sincronización: ** 
     La sincronización de datos con plataformas externas, como redes sociales o portales de empleo, debe completarse en menos de 10 segundos.
 
-* RNF-018 - Interoperabilidad:  
+* **RNF-018 - Interoperabilidad:**  
     El sistema debe ser compatible con servicios de terceros que utilicen estándares como OAuth 2.0 y REST API.
 
-* RNF-019 - Tiempo de Carga Inicial:  
+* **RNF-019 - Tiempo de Carga Inicial:**  
     El sistema debe cargar completamente la interfaz gráfica en menos de 3 segundos en conexiones estándar de banda ancha.
 
 * RNF-020 - Compatibilidad Multidispositivo:  
