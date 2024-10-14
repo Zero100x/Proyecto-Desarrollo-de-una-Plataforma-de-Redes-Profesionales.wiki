@@ -1,6 +1,6 @@
 **1. Registro y Autenticación**
 
-* RQF-001: Registro con Email
+* RQF-001: Registro con Email: 
   Como usuario, quiero registrarme con mi dirección de correo electrónico para poder acceder a la plataforma con una cuenta personalizada.
 
 * RQF-002: Registro con Redes Sociales:
