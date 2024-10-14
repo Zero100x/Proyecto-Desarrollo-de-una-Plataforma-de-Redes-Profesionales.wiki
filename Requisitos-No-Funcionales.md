@@ -49,24 +49,24 @@
 * RNF-016: Auditoría de Cambios en Configuración  
     Cada cambio en la configuración de privacidad del usuario debe ser registrado en un log de auditoría por un periodo de 5 años.
 
-* RNF-017: Tiempo de Sincronización  
+* RNF-017: Tiempo de Sincronización:  
     La sincronización de datos con plataformas externas, como redes sociales o portales de empleo, debe completarse en menos de 10 segundos.
 
-* RNF-018: Interoperabilidad  
+* RNF-018: Interoperabilidad:  
     El sistema debe ser compatible con servicios de terceros que utilicen estándares como OAuth 2.0 y REST API.
 
-* RNF-019: Tiempo de Carga Inicial  
+* RNF-019: Tiempo de Carga Inicial:  
     El sistema debe cargar completamente la interfaz gráfica en menos de 3 segundos en conexiones estándar de banda ancha.
 
-* RNF-020: Compatibilidad Multidispositivo  
+* RNF-020: Compatibilidad Multidispositivo:  
     La interfaz debe ser completamente funcional en dispositivos móviles, tabletas y navegadores web utilizando principios de diseño responsive.
 
-* RNF-021: Resistencia a Ataques DDoS 
+* RNF-021: Resistencia a Ataques DDoS: 
     El sistema debe implementar medidas de protección contra ataques DDoS, utilizando servicios de mitigación como Cloudflare o similares.
 
-* RNF-022: Monitoreo y Alerta de Fallos 
+* RNF-022: Monitoreo y Alerta de Fallos: 
     El sistema debe contar con un servicio de monitoreo en tiempo real que alerte sobre caídas o fallos en menos de 1 minuto.
 
-* RNF-023: Mantenimiento y Actualización  
+* RNF-023: Mantenimiento y Actualización:  
     Las actualizaciones del sistema deben realizarse sin interrumpir el servicio, utilizando técnicas de deployment en caliente.
 
