@@ -41,80 +41,80 @@
 * RQF-012: Recepción de Solicitudes de Conexión:
   Como usuario, quiero recibir solicitudes de conexión para decidir si acepto o rechazo la conexión.
 
-RQF-013: Gestión de Conexiones:
+* RQF-013: Gestión de Conexiones:
   Como usuario, quiero gestionar mis conexiones para mantener organizada mi red de contactos y eliminar aquellas que ya no sean relevantes.
 
-RQF-014: Visualización de Actualizaciones en Feed:
+* RQF-014: Visualización de Actualizaciones en Feed:
   Como usuario, quiero ver las actualizaciones de mis contactos en el feed para mantenerme informado sobre sus actividades recientes.
 
 **4. Publicaciones y Contenido**
 
-RQF-015: Creación de Publicaciones de Texto:
+* RQF-015: Creación de Publicaciones de Texto:
   Como usuario, quiero crear publicaciones de texto en mi perfil para compartir información y opiniones con mis contactos.
 
-RQF-016: Adjuntar Contenido Multimedia:
+* RQF-016: Adjuntar Contenido Multimedia:
   Como usuario, quiero adjuntar imágenes o videos en mis publicaciones para hacerlas más atractivas e informativas.
 
-RQF-017: Interacción con Publicaciones (Me gusta, comentarios, compartir):
+* RQF-017: Interacción con Publicaciones (Me gusta, comentarios, compartir):
   Como usuario, quiero interactuar con las publicaciones de otros mediante me gusta, comentarios, y la opción de compartir para mostrar mi apoyo o 
   generar conversación.
 
-RQF-018: Desactivar Comentarios en Publicaciones:
+* RQF-018: Desactivar Comentarios en Publicaciones:
   Como usuario, quiero poder desactivar los comentarios en mis publicaciones para limitar la interacción si lo considero necesario.
 
 **5. Búsqueda y Exploración de Perfiles**
 
-RQF-019: Búsqueda de Perfiles por Nombre:
+* RQF-019: Búsqueda de Perfiles por Nombre:
   Como usuario, quiero buscar perfiles por nombre para encontrar rápidamente a personas específicas en la plataforma.
 
-RQF-020: Búsqueda por Criterios Adicionales (ubicación, industria):
+* RQF-020: Búsqueda por Criterios Adicionales (ubicación, industria):
   Como usuario, quiero buscar perfiles utilizando filtros como ubicación o industria para encontrar personas relevantes a mi área profesional.
 
-RQF-021: Filtrado de Resultados de Búsqueda:
+* RQF-021: Filtrado de Resultados de Búsqueda:
   Como usuario, quiero aplicar filtros avanzados a mis búsquedas para obtener resultados más precisos.
 
-RQF-022: Guardar Búsquedas Frecuentes:
+* RQF-022: Guardar Búsquedas Frecuentes:
   Como usuario, quiero guardar mis búsquedas frecuentes para acceder fácilmente a los resultados en futuras ocasiones.
 
 **6. Ofertas de Empleo y Postulaciones**
 
-RQF-023: Publicación de Ofertas de Empleo:
+* RQF-023: Publicación de Ofertas de Empleo:
   Como empleador, quiero publicar ofertas de empleo en la plataforma para atraer candidatos calificados.
 
-RQF-024: Gestión de Postulaciones:
+* RQF-024: Gestión de Postulaciones:
   Como usuario, quiero gestionar las ofertas a las que he postulado para hacer seguimiento de mi estado en cada proceso.
 
-RQF-025: Aplicar a Ofertas de Empleo:
+* RQF-025: Aplicar a Ofertas de Empleo:
   Como usuario, quiero postularme a ofertas de empleo directamente en la plataforma para facilitar el proceso de búsqueda laboral.
 
-RQF-026: Visualización de Estado de Postulaciones:
+* RQF-026: Visualización de Estado de Postulaciones:
   Como usuario, quiero ver el estado de mis postulaciones para estar informado de su progreso en tiempo real.
 
 **7. Mensajería y Notificaciones**
 
-RQF-027: Enviar Mensajes Directos:
+* RQF-027: Enviar Mensajes Directos:
   Como usuario, quiero enviar mensajes directos a otros usuarios para comunicarme de manera privada y rápida.
 
-RQF-028: Historial de Mensajes:
+* RQF-028: Historial de Mensajes:
   Como usuario, quiero ver el historial de mis conversaciones para acceder a información previamente compartida.
 
-RQF-029: Notificaciones de Solicitudes de Conexión:
+* RQF-029: Notificaciones de Solicitudes de Conexión:
   Como usuario, quiero recibir notificaciones de nuevas solicitudes de conexión para gestionarlas de inmediato.
 
-RQF-030: Notificaciones de Mensajes y Actualizaciones:
+* RQF-030: Notificaciones de Mensajes y Actualizaciones:
   Como usuario, quiero recibir notificaciones de nuevos mensajes y actualizaciones relevantes para estar al tanto de las interacciones en la plataforma.
 
 **8. Privacidad y Configuración de la Cuenta**
 
-RQF-031: Configuración de Privacidad del Perfil:
+* RQF-031: Configuración de Privacidad del Perfil:
   Como usuario, quiero configurar la privacidad de mi perfil para controlar quién puede ver mi información personal y profesional.
 
-RQF-032: Gestión de Configuración de Cuenta:
+* RQF-032: Gestión de Configuración de Cuenta:
   Como usuario, quiero gestionar mi configuración de cuenta para modificar mis datos personales, contraseña y preferencias de notificación.
 
 **9. Integración con Otras Plataformas**
 
-RQF-033: Importación de Datos de Trabajos:
+* RQF-033: Importación de Datos de Trabajos:
   Como usuario, quiero importar datos de mis trabajos anteriores desde otras plataformas para ahorrar tiempo al completar mi perfil 
 
 
