@@ -90,3 +90,19 @@ RQF-025: Aplicar a Ofertas de Empleo:
 RQF-026: Visualización de Estado de Postulaciones:
   Como usuario, quiero ver el estado de mis postulaciones para estar informado de su progreso en tiempo real.
 
+7. Mensajería y Notificaciones
+
+RQF-027: Enviar Mensajes Directos:
+  Como usuario, quiero enviar mensajes directos a otros usuarios para comunicarme de manera privada y rápida.
+
+RQF-028: Historial de Mensajes:
+  Como usuario, quiero ver el historial de mis conversaciones para acceder a información previamente compartida.
+
+RQF-029: Notificaciones de Solicitudes de Conexión:
+  Como usuario, quiero recibir notificaciones de nuevas solicitudes de conexión para gestionarlas de inmediato.
+
+RQF-030: Notificaciones de Mensajes y Actualizaciones:
+  Como usuario, quiero recibir notificaciones de nuevos mensajes y actualizaciones relevantes para estar al tanto de las interacciones en la plataforma.
+
+
+
