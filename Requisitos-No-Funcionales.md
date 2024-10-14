@@ -43,10 +43,10 @@
 * RNF-014: Escalabilidad de Notificaciones: 
     El sistema debe poder gestionar hasta 500,000 notificaciones simultáneas sin retrasos perceptibles.
 
-* RNF-015: Conformidad con Normativas de Privacidad  
+* RNF-015: Conformidad con Normativas de Privacidad:  
     El sistema debe cumplir con todas las normativas de privacidad locales e internacionales, como el Reglamento General de Protección de Datos (GDPR).
 
-* RNF-016: Auditoría de Cambios en Configuración  
+* RNF-016: Auditoría de Cambios en Configuración:  
     Cada cambio en la configuración de privacidad del usuario debe ser registrado en un log de auditoría por un periodo de 5 años.
 
 * RNF-017: Tiempo de Sincronización:  
