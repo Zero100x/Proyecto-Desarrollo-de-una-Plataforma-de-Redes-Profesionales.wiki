@@ -1,46 +1,46 @@
 **Requerimientos No Funcionales (RNF)**
 
-* RNF-001: Seguridad de la Información 
+* RNF-001: Seguridad de la Información: 
    El sistema debe asegurar que todas las contraseñas y datos sensibles sean almacenados usando un algoritmo de cifrado robusto como bcrypt o SHA-256.
 
-* RNF-002: Tiempo de Respuesta de Autenticación  
+* RNF-002: Tiempo de Respuesta de Autenticación:  
    El tiempo de respuesta para el proceso de autenticación no debe exceder los 2 segundos.
 
-* RNF-003: Capacidad de Almacenamiento de Imágenes
+* RNF-003: Capacidad de Almacenamiento de Imágenes:
    El sistema debe soportar la subida de imágenes con un tamaño máximo de 5 MB, y comprimirlas automáticamente para optimizar el almacenamiento.
 
-* RNF-004: Consistencia de Datos  
+* RNF-004: Consistencia de Datos:  
    Las actualizaciones en el perfil del usuario deben reflejarse en todo el sistema en menos de 3 segundos.
 
-* RNF-005: Escalabilidad en la Gestión de Conexiones  
+* RNF-005: Escalabilidad en la Gestión de Conexiones:  
    El sistema debe soportar hasta 100,000 usuarios concurrentes sin afectar el rendimiento en la gestión de conexiones.
 
-* RNF-006: Disponibilidad del Sistema  
+* RNF-006: Disponibilidad del Sistema:  
    El sistema debe garantizar una disponibilidad del 99.95%, con una ventana de mantenimiento máximo de 4 horas al mes.
 
-* RNF-007: Capacidad de Almacenamiento de Contenido  
+* RNF-007: Capacidad de Almacenamiento de Contenido:  
    El sistema debe permitir la carga de archivos multimedia de hasta 10 MB por archivo, con una capacidad total de 1 TB de almacenamiento en la base de 
    datos.
 
-* RNF-008: Tiempo de Carga de Publicaciones  
+* RNF-008: Tiempo de Carga de Publicaciones:  
    El tiempo de publicación de un post, incluyendo multimedia, no debe superar los 5 segundos.
 
-* RNF-009: Optimización de Búsquedas  
+* RNF-009: Optimización de Búsquedas:  
    El sistema debe procesar búsquedas en menos de 2 segundos para búsquedas con menos de 100,000 resultados.
 
-* RNF-010: Indexación de Datos  
+* RNF-010: Indexación de Datos:  
     Todos los perfiles deben ser indexados para permitir una búsqueda eficiente mediante un motor de búsqueda como ElasticSearch.
 
-* RNF-011: Capacidad de Escalabilidad en Ofertas  
+* RNF-011: Capacidad de Escalabilidad en Ofertas:  
     El sistema debe poder gestionar un máximo de 500,000 ofertas de empleo activas sin comprometer el rendimiento.
 
-* RNF-012: Protección de Datos  
+* RNF-012: Protección de Datos:  
     Toda la información relacionada con postulaciones y ofertas debe cumplir con las normativas de protección de datos como GDPR.
 
-* RNF-013: Tiempo de Entrega de Mensajes  
+* RNF-013: Tiempo de Entrega de Mensajes:  
     Los mensajes directos deben entregarse en menos de 1 segundo en conexiones de banda ancha estándar.
 
-* RNF-014: Escalabilidad de Notificaciones 
+* RNF-014: Escalabilidad de Notificaciones: 
     El sistema debe poder gestionar hasta 500,000 notificaciones simultáneas sin retrasos perceptibles.
 
 * RNF-015: Conformidad con Normativas de Privacidad  
