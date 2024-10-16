@@ -70,4 +70,6 @@
 * **RNF-023 - Mantenimiento y Actualización:**  
     Las actualizaciones del sistema deben realizarse sin interrumpir el servicio, utilizando técnicas de deployment en caliente.
 
+* **RNF-024 - Portabilidad :** El sistema debe ser portátil y ejecutarse en diferentes entornos (nube, servidores locales, etc.) sin modificaciones significativas.
+* **
 
