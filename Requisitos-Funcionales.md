@@ -78,11 +78,12 @@
 
 **6. Ofertas de Empleo y Postulaciones**
 
-* **RQF-023 - Publicación de Ofertas de Empleo:**
-  Como empleador, quiero publicar ofertas de empleo en la plataforma para atraer candidatos calificados.
+* **RQF-023 - Publicación y gestión de Ofertas de Empleo:**
+  Como empleador, quiero publicar y gestionar ofertas de empleo en la plataforma para atraer descartar o aceptar candidatos calificados, también editar o 
+  eliminar la oferta.
 
 * **RQF-024 - Gestión de Postulaciones:**
-  Como usuario, quiero gestionar las ofertas a las que he postulado para hacer seguimiento de mi estado en cada proceso.
+  Como usuario, quiero gestionar las ofertas a las que he postulado para hacer seguimiento de mi estado en cada proceso y poder retirar mi postulación.
 
 * **RQF-025 - Aplicar a Ofertas de Empleo:**
   Como usuario, quiero postularme a ofertas de empleo directamente en la plataforma para facilitar el proceso de búsqueda laboral.
