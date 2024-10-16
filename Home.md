@@ -2,7 +2,7 @@
 
 ## **Enunciado del proyecto**
 
-Enunciado del Proyecto: Desarrollo de una Plataforma de Redes Profesionales
+Desarrollo de una Plataforma de Redes Profesionales
 
 Objetivo del Proyecto:
 
