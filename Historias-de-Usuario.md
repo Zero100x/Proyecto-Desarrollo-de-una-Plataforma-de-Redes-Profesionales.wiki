@@ -1,4 +1,3 @@
-Historias de Usuario Ajustadas:
 1. Gestión de perfil
 Como: Usuario registrado en la plataforma,
 Quiero: poder crear y actualizar mi perfil personal con mis datos profesionales (nombre, experiencia laboral, habilidades, educación, etc.),
