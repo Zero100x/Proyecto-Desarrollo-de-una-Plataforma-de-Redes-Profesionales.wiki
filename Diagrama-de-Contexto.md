@@ -1,1 +1,2 @@
-![Untitled](https://github.com/user-attachments/assets/984a9a90-472b-445c-a23d-98d39abd715e)
+
+![Diagrama de contexto](https://github.com/user-attachments/assets/05229b1e-31b4-425d-9948-cd0553e5fc04)
