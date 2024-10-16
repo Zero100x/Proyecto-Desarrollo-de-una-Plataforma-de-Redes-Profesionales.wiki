@@ -1,7 +1,7 @@
 **Requerimientos No Funcionales (RNF)**
 
 * **RNF-001 - Seguridad de la Información:**
-   El sistema debe asegurar que todas las contraseñas y datos sensibles sean almacenados usando un algoritmo de cifrado robusto como bcrypt o SHA-256.
+   El sistema debe asegurar que todas las contraseñas y datos sensibles sean almacenados usando un algoritmo de cifrado robusto como (bcrypt o SHA-256).
 
 * **RNF-002 - Tiempo de Respuesta de Autenticación:**  
    El tiempo de respuesta para el proceso de autenticación no debe exceder los 2 segundos.
@@ -16,7 +16,7 @@
    El sistema debe soportar hasta 100,000 usuarios concurrentes sin afectar el rendimiento en la gestión de conexiones.
 
 * **RNF-006 - Disponibilidad del Sistema:**  
-   El sistema debe garantizar una disponibilidad del 99.95%, con una ventana de mantenimiento máximo de 4 horas al mes.
+   El sistema debe garantizar una disponibilidad del 99.95 %, con una ventana de mantenimiento máximo de 4 horas al mes.
 
 * **RNF-007 - Capacidad de Almacenamiento de Contenido:**  
    El sistema debe permitir la carga de archivos multimedia de hasta 10 MB por archivo, con una capacidad total de 1 TB de almacenamiento en la base de 
@@ -69,4 +69,5 @@
 
 * **RNF-023 - Mantenimiento y Actualización:**  
     Las actualizaciones del sistema deben realizarse sin interrumpir el servicio, utilizando técnicas de deployment en caliente.
+
 
