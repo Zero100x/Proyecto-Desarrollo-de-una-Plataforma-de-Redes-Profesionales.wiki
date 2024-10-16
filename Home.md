@@ -52,9 +52,6 @@ Diseñar una interfaz de usuario intuitiva y amigable, adaptable a dispositivos 
 Asegurar que el sistema sea accesible y cumpla con estándares de usabilidad.
 Consideraciones Adicionales:
 
-El sistema debe ser escalable para manejar un número creciente de usuarios y datos.
-Debe incluir mecanismos para la protección de datos y la seguridad de la información personal.
-
 
 
 
